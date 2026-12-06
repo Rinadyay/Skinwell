@@ -1,0 +1,431 @@
+
+/* General Page Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff8fa;
+    color: #514047;
+}
+
+/* Header */
+header {
+    background-color: #f8dce5;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #a64d70;
+    margin: 0;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #75465a;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c45d87;
+    transform: translateY(-3px);
+}
+
+/* Main Content */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border: 1px solid #f3d5df;
+    border-radius: 15px;
+}
+
+h2 {
+    color: #b45c7d;
+}
+
+/* Links and Lists */
+section a {
+    color: #b45c7d;
+}
+
+li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+    padding-left: 5px;
+}
+
+ul {
+    list-style-type: square;
+}
+
+ol {
+    list-style-type: decimal;
+}
+
+ul li::marker {
+    color: #c45d87;
+}
+
+ol li::marker {
+    color: #a64d70;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background-color: #f8dce5;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* Saudi Weather Routine Builder */
+
+.routine-builder {
+    background-color: #fff0f5;
+    border: 2px solid #f2c6d5;
+    border-radius: 18px;
+    padding: 30px;
+    margin: 30px 0;
+}
+
+.routine-builder h2 {
+    color: #a64d70;
+    text-align: center;
+}
+
+.routine-builder p {
+    line-height: 1.7;
+}
+
+.routine-builder label {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #75465a;
+}
+
+.routine-builder select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e5b5c6;
+    border-radius: 8px;
+    background-color: white;
+    color: #514047;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.routine-builder button {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background-color: #c45d87;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.routine-builder button:hover {
+    background-color: #a64d70;
+    transform: translateY(-3px);
+}
+
+#routineResult {
+    background-color: white;
+    border: 1px solid #f2c6d5;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+    line-height: 1.8;
+    white-space: pre-line;
+    color: #514047;
+}
+
+/* Mobile Styling */
+@media (max-width: 600px) {
+    .routine-builder {
+        padding: 18px;
+    }
+
+    .routine-builder button {
+        font-size: 14px;
+    }
+}
+
+/* Skincare Ingredient Table */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin: 25px 0;
+}
+
+.ingredient-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    background-color: #ffffff;
+    border: 1px solid #efc5d4;
+}
+
+.ingredient-table th,
+.ingredient-table td {
+    padding: 16px 20px;
+    text-align: left;
+    border: 1px solid #f2d6e0;
+    line-height: 1.5;
+}
+
+.ingredient-table th {
+    background-color: #eeb6ca;
+    color: #75465a;
+    font-size: 16px;
+}
+
+.ingredient-table th:first-child,
+.ingredient-table td:first-child {
+    width: 38%;
+}
+
+.ingredient-table td {
+    color: #514047;
+    font-size: 15px;
+}
+
+.ingredient-table tbody tr:nth-child(even) {
+    background-color: #fff0f5;
+}
+
+.ingredient-table tbody tr:hover {
+    background-color: #fce1eb;
+    transition: background-color 0.3s ease;
+}
+
+@media (max-width: 600px) {
+    .ingredient-table th,
+    .ingredient-table td {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
+
+/* Skin Types Grid Layout */
+
+.skin-types {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skin-types article {
+    position: relative;
+    background-color: #fff0f5;
+    border: 1px solid #f2c6d5;
+    border-radius: 12px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.skin-types article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(166, 77, 112, 0.12);
+}
+
+.skin-types h3 {
+    color: #a64d70;
+}
+
+.skin-types p {
+    line-height: 1.6;
+}
+
+/* Responsive Grid */
+@media (max-width: 700px) {
+    .skin-types {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .skin-types {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Floating Skin Card Label */
+
+.skin-tag {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: #eeb6ca;
+    color: #75465a;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: bold;
+    animation: gentlePulse 2s infinite ease-in-out;
+}
+
+/* Gentle Pink Animation */
+
+@keyframes gentlePulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.08);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Hidden Skin Tip */
+
+.skin-note {
+    display: block;
+    visibility: hidden;
+    opacity: 0;
+    margin-top: 12px;
+    padding: 10px;
+    background-color: #f8dce5;
+    color: #75465a;
+    border-radius: 8px;
+    font-size: 13px;
+    transition: opacity 0.3s ease;
+}
+
+.skin-types article:hover .skin-note {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* Skincare Illustration */
+
+.skincare-image {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 15px;
+    border: 3px solid #f8dce5;
+    transition: 0.3s;
+}
+
+.skincare-image:hover {
+    transform: scale(1.03);
+}
+
+/* Skincare Form Styling */
+
+#skin-form {
+    background-color: #fff0f5;
+    border: 2px solid #f2c6d5;
+    border-radius: 18px;
+}
+
+#skin-form h2 {
+    color: #a64d70;
+}
+
+#skin-form p {
+    line-height: 1.6;
+}
+
+#skin-form label {
+    display: block;
+    margin: 12px 0;
+    color: #75465a;
+}
+
+#skin-form input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e5b5c6;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+#skin-form input[type="radio"] {
+    accent-color: #c45d87;
+}
+
+#skin-form button {
+    background-color: #c45d87;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#skin-form button:hover {
+    background-color: #a64d70;
+    transform: translateY(-3px);
+}
+
+/* Responsive YouTube Video */
+.video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+
