@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Skinwell | Home</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Skinwell.</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="skin-guide.html">Skin Guide</a>
+            <a href="routine.html">My Routine</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="welcome">
+            <h2>Welcome to Skinwell</h2>
+
+            <p>Your journey to healthier-looking skin starts here.</p>
+
+            <p>
+                Learn about your skin, discover skincare
+                ingredients, and build a routine that works for you.
+            </p>
+
+            <a href="skin-guide.html">Explore Our Skin Guide</a>
+        </section>
+
+        <section id="about">
+            <h2>About Skinwell</h2>
+
+            <p>
+                Skinwell is an educational website designed
+                to make skincare easier to understand.
+            </p>
+
+            <p>
+                <strong>Simple skincare</strong> can make
+                everyday self-care feel easier.
+                <em>Consistency</em> matters more than
+                complicated routines.
+            </p>
+
+            <p>Take your time and learn what your skin needs.</p>
+        </section>
+
+        <section id="tips">
+            <h2>Three Skincare Essentials</h2>
+
+            <ul>
+                <li>Cleanse your skin gently.</li>
+                <li>Use a suitable moisturizer.</li>
+                <li>Apply sunscreen during the day.</li>
+            </ul>
+
+            <h3>Basic Morning Routine</h3>
+
+            <ol>
+                <li>Cleanser</li>
+                <li>Moisturizer</li>
+                <li>Sunscreen</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Learn More</h2>
+
+            <a href="#welcome">Back to the top</a>
+
+            <br><br>
+
+            <a href="https://www.aad.org/"
+               target="_blank"
+               rel="noopener">
+                Visit the American Academy of Dermatology
+            </a>
+        </section>
+        
+        <section id="skin-form">
+            <h2>Let's Get to Know Your Skin</h2>
+
+            <p>Tell us a little about yourself and your skincare interests.</p>
+
+            <form>
+                <label for="visitorName">Your name:</label>
+                <input type="text" id="visitorName" name="visitorName"
+                       placeholder="Enter your name" required>
+
+                <p>What is your skin type?</p>
+
+                <label>
+                    <input type="radio" name="skinType" value="normal"  required>
+                    Normal
+                </label>
+
+                <label>
+                    <input type="radio" name="skinType" value="dry">
+                    Dry
+                </label>
+
+                <label>
+                    <input type="radio" name="skinType" value="oily">
+                    Oily
+                </label>
+
+                <label>
+                    <input type="radio" name="skinType" value="combination">
+                    Combination
+                </label>
+
+                <label>
+                    <input type="radio" name="skinType" value="sensitive">
+                    Sensitive
+                </label>
+
+                <br>
+
+                <button type="submit">Submit</button>
+                <p id="formMessage"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Skinwell. All rights reserved.</p>
+        <p>Educational Website – SE310 Final Project</p>
+    </footer>
+
+</body>
+</html>

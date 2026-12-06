@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Skinwell | My Routine</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Skinwell.</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="skin-guide.html">Skin Guide</a>
+            <a href="routine.html">My Routine</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>My Personal Skincare Routine</h2>
+
+            <p>
+                A simple routine that I follow every day
+                to take care of my skin.
+            </p>
+        </section>
+
+        <section class="routine-card">
+            <h2>☀️ My Morning Routine</h2>
+
+            <ol>
+                <li>Rinse my face with cold water.</li>
+                <li>Apply SPF 50 sunscreen to my face.</li>
+                <li>Apply sunscreen to my hands too.</li>
+            </ol>
+        </section>
+
+        <section class="routine-card">
+            <h2>🌙 My Evening Routine</h2>
+
+            <ol>
+                <li>Rinse my face with cold water.</li>
+                <li>Wash my face with a gentle cleanser.</li>
+                <li>Spray toner.</li>
+                <li>Apply snail mucin serum while my face is damp.</li>
+                <li>Apply face moisturizer.</li>
+                <li>Finish with lip balm.</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>A Little Reminder</h2>
+
+            <p>
+                Skincare does not have to be complicated.
+                Consistency and choosing products suitable
+                for your skin are important.
+            </p>
+        </section>
+
+        <section class="routine-builder">
+
+            <h2>☀️ Saudi Weather Routine Builder</h2>
+
+            <p>
+                Hot weather, strong sunlight and outdoor activities
+                can affect your skincare needs.
+                Let's build a simple routine for you!
+            </p>
+
+            <label for="skinType">Choose your skin type:</label>
+
+            <select id="skinType">
+                <option value="">Select your skin type</option>
+                <option value="normal">Normal</option>
+                <option value="dry">Dry</option>
+                <option value="oily">Oily</option>
+                <option value="combination">Combination</option>
+                <option value="sensitive">Sensitive</option>
+            </select>
+
+            <label for="outdoorTime">
+                How much time do you spend outdoors?
+            </label>
+
+            <select id="outdoorTime">
+                <option value="">Select outdoor time</option>
+                <option value="indoors">Mostly indoors</option>
+                <option value="some">Some time outdoors</option>
+                <option value="lots">A lot of time outdoors</option>
+            </select>
+
+            <button id="buildRoutine">
+                Build My Routine
+            </button>
+
+            <div id="routineResult">
+                <p>Your personalized routine will appear here!</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Skinwell. All rights reserved.</p>
+        <p>Educational Website – SE310 Final Project</p>
+    </footer>
+
+</body>
+</html>
